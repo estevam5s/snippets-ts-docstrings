@@ -1,0 +1,247 @@
+{
+  "name": "snippets-ts-docstrings",
+  "displayName": "Snippets em TypeScript Docstrings",
+  "description": "Adds docstrings like, @param to your functions, classes and more.",
+  "version": "0.0.8",
+  "publisher": "EstevamSouza",
+  "icon": "icon.png",
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/snippets-ts-docstrings/issues"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.41.0"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/snippets-ts-docstrings.git"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:extension.class",
+    "onCommand:extension.function",
+    "onCommand:extension.author",
+    "onCommand:extension.constantVariable",
+    "onCommand:extension.header",
+    "onCommand:extension.deprecated",
+    "onCommand:extension.generator",
+    "onCommand:extension.globalVariable",
+    "onCommand:extension.readOnly",
+    "onCommand:extension.thisKeyword",
+    "onCommand:extension.toDo",
+    "onCommand:extension.dataTypes",
+    "onCommand:extension.object",
+    "onCommand:extension.version",
+    "onCommand:extension.link"
+  ],
+  "main": "./src/extension.js",
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "homepage": "https://github.com/estevam5s/snippets-ts-docstrings#readme",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.class",
+        "title": "TSDocs: Class"
+      },
+      {
+        "command": "extension.function",
+        "title": "TSDocs: Function"
+      },
+      {
+        "command": "extension.author",
+        "title": "TSDocs: Author"
+      },
+      {
+        "command": "extension.constantVariable",
+        "title": "TSDocs: Constant variable"
+      },
+      {
+        "command": "extension.header",
+        "title": "TSDocs: Header"
+      },
+      {
+        "command": "extension.deprecated",
+        "title": "TSDocs: Deprecated item"
+      },
+      {
+        "command": "extension.generator",
+        "title": "TSDocs: Generator function"
+      },
+      {
+        "command": "extension.globalVariable",
+        "title": "TSDocs: Global variable"
+      },
+      {
+        "command": "extension.readOnly",
+        "title": "TSDocs: Read-Only item"
+      },
+      {
+        "command": "extension.thisKeyword",
+        "title": "TSDocs: this Keyword"
+      },
+      {
+        "command": "extension.toDo",
+        "title": "TSDocs: To-Do"
+      },
+      {
+        "command": "extension.dataTypes",
+        "title": "TSDocs: Data types notations"
+      },
+      {
+        "command": "extension.object",
+        "title": "TSDocs: Object"
+      },
+      {
+        "command": "extension.version",
+        "title": "TSDocs: Version"
+      },
+      {
+        "command": "extension.link",
+        "title": "TSDocs: Link"
+      },
+      {
+        "command": "extension.experimental",
+        "title": "TSDocs: Experimental"
+      },
+      {
+        "command": "extension.suppress",
+        "title": "TSDocs: Suppress"
+      },
+      {
+        "command": "extension.defaultVal",
+        "title": "TSDocs: Default value"
+      },
+      {
+        "command": "extension.summary",
+        "title": "TSDocs: Summary"
+      },
+      {
+        "command": "extension.tutorial",
+        "title": "TSDocs: Tutorial"
+      },
+      {
+        "command": "extension.inheritDoc",
+        "title": "TSDocs: InheritDoc"
+      },
+      {
+        "command": "extension.override",
+        "title": "TSDocs: Override"
+      },
+      {
+        "command": "extension.variation",
+        "title": "TSDocs: Variation"
+      },
+      {
+        "command": "extension.template",
+        "title": "TSDocs: Template"
+      },
+      {
+        "command": "extension.example",
+        "title": "TSDocs: Example"
+      },
+      {
+        "command": "extension.throws",
+        "title": "TSDocs: Throws"
+      },
+      {
+        "command": "extension.package",
+        "title": "TSDocs: Package"
+      },
+      {
+        "command": "extension.public",
+        "title": "TSDocs: Public"
+      },
+      {
+        "command": "extension.private",
+        "title": "TSDocs: Private"
+      },
+      {
+        "command": "extension.interface",
+        "title": "TSDocs: Interface"
+      },
+      {
+        "command": "extension.enumVariable",
+        "title": "TSDocs: Enum"
+      },
+      {
+        "command": "extension.mixin",
+        "title": "TSDocs: Mixin"
+      },
+      {
+        "command": "extension.namespace",
+        "title": "TSDocs: Namespace"
+      },
+      {
+        "command": "extension.typedef",
+        "title": "TSDocs: Typedef"
+      },
+      {
+        "command": "extension.callback",
+        "title": "TSDocs: Callback"
+      },
+      {
+        "command": "extension.constructor",
+        "title": "TSDocs: Constructor"
+      },
+      {
+        "command": "extension.event",
+        "title": "TSDocs: Event"
+      },
+      {
+        "command": "extension.staticSetter",
+        "title": "TSDocs: Static setter"
+      },
+      {
+        "command": "extension.staticGetter",
+        "title": "TSDocs: Static getter"
+      },
+      {
+        "command": "extension.setter",
+        "title": "TSDocs: Setter"
+      },
+      {
+        "command": "extension.method",
+        "title": "TSDocs: Method"
+      },
+      {
+        "command": "extension.asyncStaticMethod",
+        "title": "TSDocs: Async static method"
+      },
+      {
+        "command": "extension.staticMethod",
+        "title": "TSDocs: Static method"
+      }
+    ]
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "keywords": [
+    "docstrings",
+    "jsdoc",
+    "documentation",
+    "Typescript",
+    "commenting"
+  ]
+}
